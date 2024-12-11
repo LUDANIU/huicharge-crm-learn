@@ -1,0 +1,12 @@
+server:
+  port: 7006
+  shutdown: graceful
+
+
+spring:
+  application:
+    name: huicharge-crm
+  main:
+    allow-bean-definition-overriding: true
+  lifecycle:
+    timeout-per-shutdown-phase: 60s
