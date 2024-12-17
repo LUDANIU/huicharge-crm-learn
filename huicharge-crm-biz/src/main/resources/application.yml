@@ -1,0 +1,40 @@
+server:
+  port: 7006
+  shutdown: graceful
+
+
+spring:
+  application:
+    name: huicharge-crm
+  main:
+    allow-bean-definition-overriding: true
+  lifecycle:
+    timeout-per-shutdown-phase: 60s
+  #  jackson:
+  #    property-naming-strategy: SNAKE_CASE
+  datasource:
+    type: com.zaxxer.hikari.HikariDataSource
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    #    url: jdbc:mysql://127.0.0.1:3306/personal_charge?useUnicode=true&useSSL=true&characterEncoding=utf8&autoReconnect=true&allowMultiQueries=true&serverTimezone=GMT%2B8
+    #    username: root
+    #    password: 12345678
+    url: jdbc:mysql://rm-2ze7gx6j288yk5fy3ho.mysql.rds.aliyuncs.com:3306/charge_crm?useUnicode=true&useSSL=true&characterEncoding=utf8&autoReconnect=true&allowMultiQueries=true&serverTimezone=GMT%2B8
+    username: root
+    password: HuiChong1234!
+    hikari:
+      minimum-idle: 10 # 最小空闲连接数量
+      maximum-pool-size: 200 # 连接池最大连接数，默认是10
+      idle-timeout: 600000 # 空闲连接存活最大时间，默认600000（10分钟）
+      auto-commit: true # 自动提交行为,默认值：true
+      pool-name: personalChargeHikariPool # 连接池名称
+      max-lifetime: 1800000 # 此属性控制池中连接的最长生命周期，值0表示无限生命周期，默认1800000即30分钟
+      connection-timeout: 30000 # 数据库连接超时时间,默认30秒，即30000
+      connection-test-query: Select 1
+mybatis-plus:
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+  global-config:
+    db-config:
+      id-type: auto
+      #insert-strategy: ignored
+      update-strategy: ignored
