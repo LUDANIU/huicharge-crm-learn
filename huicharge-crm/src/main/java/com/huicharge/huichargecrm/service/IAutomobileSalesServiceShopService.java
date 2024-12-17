@@ -1,0 +1,16 @@
+package com.huicharge.huichargecrm.service;
+
+import com.huicharge.huichargecrm.model.entity.AutomobileSalesServiceShop;
+import com.baomidou.mybatisplus.extension.service.IService;
+
+/**
+ * <p>
+ * 4s店铺 服务类
+ * </p>
+ *
+ * @author 小牛
+ * @since 2024-12-17
+ */
+public interface IAutomobileSalesServiceShopService extends IService<AutomobileSalesServiceShop> {
+
+}
