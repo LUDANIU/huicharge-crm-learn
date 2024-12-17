@@ -1,0 +1,16 @@
+package com.huicharge.huichargecrm.service;
+
+import com.huicharge.huichargecrm.model.entity.CarBrand;
+import com.baomidou.mybatisplus.extension.service.IService;
+
+/**
+ * <p>
+ * 汽车品牌 服务类
+ * </p>
+ *
+ * @author 小牛
+ * @since 2024-12-17
+ */
+public interface ICarBrandService extends IService<CarBrand> {
+
+}
