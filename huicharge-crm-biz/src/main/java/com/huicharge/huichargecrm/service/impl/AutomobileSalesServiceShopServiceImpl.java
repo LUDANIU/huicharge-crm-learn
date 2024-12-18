@@ -1,5 +1,7 @@
 package com.huicharge.huichargecrm.service.impl;
 
+import cn.hutool.core.bean.BeanUtil;
+import com.huicharge.huichargecrm.model.dto.ShopInsertDTO;
 import com.huicharge.huichargecrm.model.entity.AutomobileSalesServiceShop;
 import com.huicharge.huichargecrm.mapper.AutomobileSalesServiceShopMapper;
 import com.huicharge.huichargecrm.service.IAutomobileSalesServiceShopService;
@@ -16,5 +18,13 @@ import org.springframework.stereotype.Service;
  */
 @Service
 public class AutomobileSalesServiceShopServiceImpl extends ServiceImpl<AutomobileSalesServiceShopMapper, AutomobileSalesServiceShop> implements IAutomobileSalesServiceShopService {
-
+    /*
+     *新增4s店
+     * */
+    @Override
+    public Boolean addAutomobileSalesServiceShop(ShopInsertDTO dto) {
+        AutomobileSalesServiceShop shop =
+                BeanUtil.copyProperties(dto, AutomobileSalesServiceShop.class);
+        return this.save(shop);
+    }
 }

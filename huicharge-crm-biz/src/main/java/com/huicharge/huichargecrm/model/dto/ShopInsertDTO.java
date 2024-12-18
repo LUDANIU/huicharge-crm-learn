@@ -5,17 +5,18 @@ import lombok.Builder;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 
+import javax.validation.constraints.NotNull;
+
 /**
  * @author 鲁昊天
- * @date 2024/12/18
  */
 @Builder
 @NoArgsConstructor
 @AllArgsConstructor
 @Data
 public class ShopInsertDTO {
-    private Long id;
     private Long carBrandId;
+    @NotNull(message = "公司名称不能为空")
     private String companyName;
     private String provinceCode;
     private String cityCode;

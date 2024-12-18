@@ -1,5 +1,6 @@
 package com.huicharge.huichargecrm.service;
 
+import com.huicharge.huichargecrm.model.dto.ShopInsertDTO;
 import com.huicharge.huichargecrm.model.entity.AutomobileSalesServiceShop;
 import com.baomidou.mybatisplus.extension.service.IService;
 
@@ -12,5 +13,8 @@ import com.baomidou.mybatisplus.extension.service.IService;
  * @since 2024-12-17
  */
 public interface IAutomobileSalesServiceShopService extends IService<AutomobileSalesServiceShop> {
-
+    /*
+     *新增4S店
+     * */
+    Boolean addAutomobileSalesServiceShop(ShopInsertDTO dto);
 }
