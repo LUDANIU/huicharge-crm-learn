@@ -1,9 +1,13 @@
 package com.huicharge.huichargecrm.controller;
 
 
+import com.huicharge.huichargecrm.result.Result;
+import com.huicharge.huichargecrm.service.IAutomobileSalesServiceShopService;
+import lombok.RequiredArgsConstructor;
+import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 
-import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.RestController;
 
 /**
  * <p>
@@ -13,8 +17,15 @@ import org.springframework.stereotype.Controller;
  * @author 小牛
  * @since 2024-12-17
  */
-@Controller
-@RequestMapping("/automobile-sales-service-shop")
+@RestController
+@RequiredArgsConstructor
+@RequestMapping("/automobilesalesserviceshop")
 public class AutomobileSalesServiceShopController {
+    private final IAutomobileSalesServiceShopService shopService ;
+    @PostMapping("add-automobile-sales-service-shop")
+    Result<Boolean> addAutomobileSalesServiceShop(){
+
+        return new Result<>(true) ;
+    }
 
 }
