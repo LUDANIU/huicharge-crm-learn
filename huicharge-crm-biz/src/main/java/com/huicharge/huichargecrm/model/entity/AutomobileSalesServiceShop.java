@@ -20,7 +20,7 @@ import lombok.experimental.Accessors;
 @Data
 @EqualsAndHashCode(callSuper = false)
 @Accessors(chain = true)
-@TableName("automobile_sales_service_shop")
+@TableName("c_automobile_sales_service_shop")
 public class AutomobileSalesServiceShop implements Serializable {
 
     private static final long serialVersionUID = 1L;
