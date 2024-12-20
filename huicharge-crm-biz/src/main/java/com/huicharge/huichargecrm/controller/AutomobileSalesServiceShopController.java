@@ -2,6 +2,7 @@ package com.huicharge.huichargecrm.controller;
 
 
 import com.huicharge.huichargecrm.model.dto.ShopInsertDTO;
+import com.huicharge.huichargecrm.model.dto.ShopModifyDTO;
 import com.huicharge.huichargecrm.result.Result;
 import com.huicharge.huichargecrm.service.IAutomobileSalesServiceShopService;
 import lombok.RequiredArgsConstructor;
@@ -28,11 +29,21 @@ import org.springframework.web.bind.annotation.RestController;
 public class AutomobileSalesServiceShopController {
     private final IAutomobileSalesServiceShopService shopService;
 
+    /*
+    * 新增4S店
+    * */
     @PostMapping("add-automobile-sales-service-shop")
     Result<Boolean> addAutomobileSalesServiceShop(@RequestBody @Validated ShopInsertDTO dto) {
-        log.info("新增4s店信息：{}",dto);
         Boolean isSave = shopService.addAutomobileSalesServiceShop(dto);
         return new Result<>(isSave);
+    }
+    /*
+    * 修改4s店
+    * */
+    @PostMapping("modify-automobile-sales-service-shop")
+    Result<Boolean> modifyAutomobileSalesServiceShop(@RequestBody @Validated ShopModifyDTO dto) {
+        Boolean isModify = shopService.modifyAutomobileSalesServiceShop(dto);
+        return new Result<>(isModify);
     }
 
 }

@@ -16,7 +16,7 @@ public class Result<T> implements Serializable {
 
     private T result;
 
-    private String resultCode;
+    private int resultCode;
 
     private String resultMsg;
 
@@ -53,13 +53,13 @@ public class Result<T> implements Serializable {
     /**
      * 初始化 Result 常用于正确的返回
      */
-    public Result(ResultCode resultCode, T result) {
+/*    public Result(ResultCode resultCode, T result) {
         this.resultCode = resultCode.getResultCode();
         this.resultMsg = resultCode.getResultMsg();
         this.result = result;
-    }
+    }*/
 
     public Boolean getSuccess() {
-        return ResultCodes.OK.getResultCode().equals(resultCode);
+        return ResultCodes.OK.getResultCode()==resultCode;
     }
 }

@@ -7,11 +7,11 @@ import lombok.Data;
  */
 @Data
 public class ResultCode {
-    private String resultCode;
+    private int resultCode;
     private String resultMsg;
 
 
-    public ResultCode(String resultCode, String resultMsg) {
+    public ResultCode(int resultCode, String resultMsg) {
         this.resultCode = resultCode;
         this.resultMsg = resultMsg;
     }

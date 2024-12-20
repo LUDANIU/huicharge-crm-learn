@@ -2,6 +2,7 @@ package com.huicharge.huichargecrm.service.impl;
 
 import cn.hutool.core.bean.BeanUtil;
 import com.huicharge.huichargecrm.model.dto.ShopInsertDTO;
+import com.huicharge.huichargecrm.model.dto.ShopModifyDTO;
 import com.huicharge.huichargecrm.model.entity.AutomobileSalesServiceShop;
 import com.huicharge.huichargecrm.mapper.AutomobileSalesServiceShopMapper;
 import com.huicharge.huichargecrm.service.IAutomobileSalesServiceShopService;
@@ -26,5 +27,20 @@ public class AutomobileSalesServiceShopServiceImpl extends ServiceImpl<Automobil
         AutomobileSalesServiceShop shop =
                 BeanUtil.copyProperties(dto, AutomobileSalesServiceShop.class);
         return this.save(shop);
+    }
+
+    /*
+     *修改4S店
+     * */
+    @Override
+    public Boolean modifyAutomobileSalesServiceShop(ShopModifyDTO dto) {
+        AutomobileSalesServiceShop shop = this.lambdaQuery()
+                .eq(AutomobileSalesServiceShop::getId, dto.getId())
+                .one();
+        if (shop == null) {
+
+        }
+        shop =BeanUtil.copyProperties(dto, AutomobileSalesServiceShop.class);
+        return null;
     }
 }
