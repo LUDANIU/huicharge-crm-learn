@@ -28,8 +28,8 @@ public class GlobalExceptionHandler {
     /**
      * 全局未知异常
      */
-    @ExceptionHandler(Exception.class)
     @ResponseBody
+    @ExceptionHandler(Exception.class)
     public Result<String> exceptionHandler(Exception e) {
         log.error("全局未知异常捕获：{}", e.getMessage());
         return new Result<>(ResultCodes.SYSTEM_EXCEPTION);

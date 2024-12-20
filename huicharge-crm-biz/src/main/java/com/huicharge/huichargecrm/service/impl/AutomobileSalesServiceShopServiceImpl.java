@@ -1,10 +1,12 @@
 package com.huicharge.huichargecrm.service.impl;
 
 import cn.hutool.core.bean.BeanUtil;
+import com.huicharge.huichargecrm.exception.BusinessException;
 import com.huicharge.huichargecrm.model.dto.ShopInsertDTO;
 import com.huicharge.huichargecrm.model.dto.ShopModifyDTO;
 import com.huicharge.huichargecrm.model.entity.AutomobileSalesServiceShop;
 import com.huicharge.huichargecrm.mapper.AutomobileSalesServiceShopMapper;
+import com.huicharge.huichargecrm.result.ResultCodes;
 import com.huicharge.huichargecrm.service.IAutomobileSalesServiceShopService;
 import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
 import org.springframework.stereotype.Service;
@@ -38,9 +40,9 @@ public class AutomobileSalesServiceShopServiceImpl extends ServiceImpl<Automobil
                 .eq(AutomobileSalesServiceShop::getId, dto.getId())
                 .one();
         if (shop == null) {
-
+            throw new BusinessException(ResultCodes.OPERATION_EXCEPTION);//没有该店铺
         }
-        shop =BeanUtil.copyProperties(dto, AutomobileSalesServiceShop.class);
+        shop = BeanUtil.copyProperties(dto, AutomobileSalesServiceShop.class);
         return null;
     }
 }

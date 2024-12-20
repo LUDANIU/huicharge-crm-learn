@@ -1,6 +1,7 @@
 package com.huicharge.huichargecrm.exception;
 
 
+import com.huicharge.huichargecrm.result.ResultCode;
 import lombok.Getter;
 
 /**
@@ -12,6 +13,7 @@ public class BusinessException extends RuntimeException  {
     /**
      * 错误码
      */
+    private static final long serialVersionUID = 501603141096573858L;
     private final int code;
 
     public BusinessException(int code, String message) {
@@ -19,14 +21,11 @@ public class BusinessException extends RuntimeException  {
         this.code = code;
     }
 
-    public BusinessException(ErrorCode errorCode) {
-        super(errorCode.getMessage());
-        this.code = errorCode.getCode();
+    public BusinessException(ResultCode resultCode) {
+        super(resultCode.getResultMsg());
+        this.code = resultCode.getResultCode();
     }
 
-    public BusinessException(ErrorCode errorCode, String message) {
-        super(message);
-        this.code = errorCode.getCode();
-    }
+
 
 }
