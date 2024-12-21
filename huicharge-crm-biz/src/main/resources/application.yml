@@ -36,5 +36,5 @@ mybatis-plus:
   global-config:
     db-config:
       id-type: auto
-      insert-strategy: ignored
-      update-strategy: ignored
+      #insert-strategy: ignored
+      #update-strategy: ignored
