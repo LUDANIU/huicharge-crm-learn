@@ -1,6 +1,6 @@
 package com.huicharge.huichargecrm.mapper;
 
-import com.huicharge.huichargecrm.model.entity.AutomobileSalesServiceShop;
+import com.huicharge.huichargecrm.model.entity.AutomobileSalesServiceShopDO;
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
 
 /**
@@ -11,6 +11,6 @@ import com.baomidou.mybatisplus.core.mapper.BaseMapper;
  * @author 小牛
  * @since 2024-12-17
  */
-public interface AutomobileSalesServiceShopMapper extends BaseMapper<AutomobileSalesServiceShop> {
+public interface AutomobileSalesServiceShopMapper extends BaseMapper<AutomobileSalesServiceShopDO> {
 
 }

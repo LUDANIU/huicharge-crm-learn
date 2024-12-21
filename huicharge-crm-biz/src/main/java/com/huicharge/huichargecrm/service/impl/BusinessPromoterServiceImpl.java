@@ -1,6 +1,6 @@
 package com.huicharge.huichargecrm.service.impl;
 
-import com.huicharge.huichargecrm.model.entity.BusinessPromoter;
+import com.huicharge.huichargecrm.model.entity.BusinessPromoterDO;
 import com.huicharge.huichargecrm.mapper.BusinessPromoterMapper;
 import com.huicharge.huichargecrm.service.IBusinessPromoterService;
 import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
@@ -15,6 +15,6 @@ import org.springframework.stereotype.Service;
  * @since 2024-12-17
  */
 @Service
-public class BusinessPromoterServiceImpl extends ServiceImpl<BusinessPromoterMapper, BusinessPromoter> implements IBusinessPromoterService {
+public class BusinessPromoterServiceImpl extends ServiceImpl<BusinessPromoterMapper, BusinessPromoterDO> implements IBusinessPromoterService {
 
 }

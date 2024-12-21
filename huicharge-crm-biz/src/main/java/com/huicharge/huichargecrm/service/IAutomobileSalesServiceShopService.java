@@ -2,7 +2,7 @@ package com.huicharge.huichargecrm.service;
 
 import com.huicharge.huichargecrm.model.dto.ShopInsertDTO;
 import com.huicharge.huichargecrm.model.dto.ShopModifyDTO;
-import com.huicharge.huichargecrm.model.entity.AutomobileSalesServiceShop;
+import com.huicharge.huichargecrm.model.entity.AutomobileSalesServiceShopDO;
 import com.baomidou.mybatisplus.extension.service.IService;
 
 /**
@@ -13,7 +13,7 @@ import com.baomidou.mybatisplus.extension.service.IService;
  * @author 小牛
  * @since 2024-12-17
  */
-public interface IAutomobileSalesServiceShopService extends IService<AutomobileSalesServiceShop> {
+public interface IAutomobileSalesServiceShopService extends IService<AutomobileSalesServiceShopDO> {
     /*
      *新增4S店
      * */
@@ -23,4 +23,9 @@ public interface IAutomobileSalesServiceShopService extends IService<AutomobileS
      *修改4S店
      * */
     Boolean modifyAutomobileSalesServiceShop(ShopModifyDTO dto);
+
+    /*
+     *软删除4S店
+     * */
+    Boolean deleteAutomobileSalesServiceShop(Integer id);
 }

@@ -1,6 +1,6 @@
 package com.huicharge.huichargecrm.service;
 
-import com.huicharge.huichargecrm.model.entity.VisitRecord;
+import com.huicharge.huichargecrm.model.entity.VisitRecordDO;
 import com.baomidou.mybatisplus.extension.service.IService;
 
 /**
@@ -11,6 +11,6 @@ import com.baomidou.mybatisplus.extension.service.IService;
  * @author 小牛
  * @since 2024-12-17
  */
-public interface IVisitRecordService extends IService<VisitRecord> {
+public interface IVisitRecordService extends IService<VisitRecordDO> {
 
 }

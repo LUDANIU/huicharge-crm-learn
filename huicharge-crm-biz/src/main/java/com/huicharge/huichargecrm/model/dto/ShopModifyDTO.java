@@ -20,6 +20,7 @@ public class ShopModifyDTO {
     @NotNull(message = "id不能为空")
     private Long id;
     private Long carBrandId;
+    @NotNull(message = "公司名称不能为空")
     private String companyName;
     private String provinceCode;
     private String cityCode;

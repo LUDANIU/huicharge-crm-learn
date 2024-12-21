@@ -1,6 +1,6 @@
 package com.huicharge.huichargecrm.mapper;
 
-import com.huicharge.huichargecrm.model.entity.BusinessPromoter;
+import com.huicharge.huichargecrm.model.entity.BusinessPromoterDO;
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
 
 /**
@@ -11,6 +11,6 @@ import com.baomidou.mybatisplus.core.mapper.BaseMapper;
  * @author 小牛
  * @since 2024-12-17
  */
-public interface BusinessPromoterMapper extends BaseMapper<BusinessPromoter> {
+public interface BusinessPromoterMapper extends BaseMapper<BusinessPromoterDO> {
 
 }

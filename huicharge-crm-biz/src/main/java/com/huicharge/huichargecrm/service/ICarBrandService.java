@@ -1,6 +1,6 @@
 package com.huicharge.huichargecrm.service;
 
-import com.huicharge.huichargecrm.model.entity.CarBrand;
+import com.huicharge.huichargecrm.model.entity.CarBrandDO;
 import com.baomidou.mybatisplus.extension.service.IService;
 
 /**
@@ -11,6 +11,6 @@ import com.baomidou.mybatisplus.extension.service.IService;
  * @author 小牛
  * @since 2024-12-17
  */
-public interface ICarBrandService extends IService<CarBrand> {
+public interface ICarBrandService extends IService<CarBrandDO> {
 
 }

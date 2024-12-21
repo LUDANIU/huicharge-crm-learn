@@ -1,6 +1,6 @@
 package com.huicharge.huichargecrm.service;
 
-import com.huicharge.huichargecrm.model.entity.BusinessPromoter;
+import com.huicharge.huichargecrm.model.entity.BusinessPromoterDO;
 import com.baomidou.mybatisplus.extension.service.IService;
 
 /**
@@ -11,6 +11,6 @@ import com.baomidou.mybatisplus.extension.service.IService;
  * @author 小牛
  * @since 2024-12-17
  */
-public interface IBusinessPromoterService extends IService<BusinessPromoter> {
+public interface IBusinessPromoterService extends IService<BusinessPromoterDO> {
 
 }
