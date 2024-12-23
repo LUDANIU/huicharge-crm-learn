@@ -1,4 +1,4 @@
-package com.huicharge.huichargecrm.service;
+package com.huicharge.huichargecrm.dao;
 
 import com.huicharge.huichargecrm.model.entity.CarBrandDO;
 import com.baomidou.mybatisplus.extension.service.IService;

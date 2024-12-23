@@ -1,8 +1,8 @@
-package com.huicharge.huichargecrm.service.impl;
+package com.huicharge.huichargecrm.dao.impl;
 
 import com.huicharge.huichargecrm.model.entity.BusinessPromoterDO;
 import com.huicharge.huichargecrm.mapper.BusinessPromoterMapper;
-import com.huicharge.huichargecrm.service.IBusinessPromoterService;
+import com.huicharge.huichargecrm.dao.IBusinessPromoterService;
 import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
 import org.springframework.stereotype.Service;
 

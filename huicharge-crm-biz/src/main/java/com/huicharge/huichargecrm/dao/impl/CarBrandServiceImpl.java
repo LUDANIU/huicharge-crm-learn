@@ -1,8 +1,8 @@
-package com.huicharge.huichargecrm.service.impl;
+package com.huicharge.huichargecrm.dao.impl;
 
 import com.huicharge.huichargecrm.model.entity.CarBrandDO;
 import com.huicharge.huichargecrm.mapper.CarBrandMapper;
-import com.huicharge.huichargecrm.service.ICarBrandService;
+import com.huicharge.huichargecrm.dao.ICarBrandService;
 import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
 import org.springframework.stereotype.Service;
 
