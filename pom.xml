@@ -8,7 +8,7 @@
         <version>2.6.13</version>
     </parent>
     <groupId>com.huicharge</groupId>
-    <artifactId>huicharge-crm</artifactId>
+    <artifactId>huicharge-crm-learn</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <packaging>pom</packaging>
     <name>huicharge-crm</name>
