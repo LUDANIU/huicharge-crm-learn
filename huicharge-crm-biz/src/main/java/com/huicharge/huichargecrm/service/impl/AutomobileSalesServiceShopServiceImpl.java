@@ -8,6 +8,8 @@ import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Service;
 
 import javax.annotation.Resource;
+import java.util.ArrayList;
+import java.util.List;
 
 /**
  * @author 鲁昊天
@@ -31,5 +33,8 @@ private IAutomobileSalesServiceShopDao shopDao;
     @Override
     public Boolean deleteAutomobileSalesServiceShop(Integer id) {
         return shopDao.deleteAutomobileSalesServiceShop(id);
+    }
+    public static void main(String[] args) {
+     
     }
 }
