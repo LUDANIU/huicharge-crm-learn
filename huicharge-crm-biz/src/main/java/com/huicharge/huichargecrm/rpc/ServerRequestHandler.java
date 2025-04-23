@@ -3,6 +3,7 @@ package com.huicharge.huichargecrm.rpc;
 import com.ludaniu.common.Invocation;
 import com.ludaniu.common.NettyHeader;
 import io.netty.buffer.ByteBuf;
+import io.netty.channel.ChannelFuture;
 import io.netty.channel.ChannelHandlerContext;
 import io.netty.channel.ChannelInboundHandlerAdapter;
 
@@ -23,11 +24,12 @@ import java.io.ObjectInputStream;
  * <p>
  * @CreatTime 2025-0422  20:28
  **/
-public class ServerRequestHandler  extends ChannelInboundHandlerAdapter {
+public class   ServerRequestHandler  extends ChannelInboundHandlerAdapter {
     @Override
     public void channelRead(ChannelHandlerContext ctx, Object msg) throws Exception {
         //1,读取
         ByteBuf bf=(ByteBuf)msg;
+        ByteBuf sendBf = bf.copy();
         if(bf.readableBytes()>160){
             byte[] bytes=new byte[160];
             bf.readBytes(bytes);
@@ -45,9 +47,9 @@ public class ServerRequestHandler  extends ChannelInboundHandlerAdapter {
                 System.out.println("invocation的interfaceName："+invocation.getInterfaceName());
                 System.out.println("invocation的methodName："+invocation.getMethodName());
                 System.out.println("invocation的res："+invocation.getRes());
-
             }
         }
-
+        ChannelFuture channelFuture = ctx.writeAndFlush(sendBf);
+        channelFuture.sync();
     }
 }
