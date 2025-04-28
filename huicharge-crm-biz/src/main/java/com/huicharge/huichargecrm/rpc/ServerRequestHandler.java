@@ -30,8 +30,8 @@ public class   ServerRequestHandler  extends ChannelInboundHandlerAdapter {
         //1,读取
         ByteBuf bf=(ByteBuf)msg;
         ByteBuf sendBf = bf.copy();
-        if(bf.readableBytes()>160){
-            byte[] bytes=new byte[160];
+        if(bf.readableBytes()>100){
+            byte[] bytes=new byte[100];
             bf.readBytes(bytes);
             ByteArrayInputStream bis=new ByteArrayInputStream(bytes);
             ObjectInputStream ois=new ObjectInputStream(bis);
