@@ -1,3 +1,4 @@
+import com.huicharge.huichargecrm.rpc.ServerDecoder;
 import io.netty.bootstrap.ServerBootstrap;
 import io.netty.channel.ChannelFuture;
 import io.netty.channel.ChannelInitializer;
@@ -27,6 +28,7 @@ public class TestClass {
                     protected void initChannel(NioSocketChannel ch) throws Exception {
                         System.out.println("建立了和："+ch.remoteAddress()+"的连接");
                         ChannelPipeline pipeline = ch.pipeline();
+                        pipeline.addLast(new ServerDecoder());
                         pipeline.addLast(new ServerRequestHandler());
                     }
                 }).bind(new InetSocketAddress("localhost", 9090));
