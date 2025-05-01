@@ -27,7 +27,11 @@ public class ServerDecoder extends ByteToMessageDecoder {
            ByteArrayInputStream bis=new ByteArrayInputStream(bytes);
            ObjectInputStream ois=new ObjectInputStream(bis);
            NettyHeader header=(NettyHeader)ois.readObject();
-           System.out.println("[解码器]读取到请求头，id："+header.getRequestID());
+           //判断发送的是否是net-daniu的通信协议
+           if(header.getFlag()!=0X14141424){
+               throw new Exception("不符合net-daniu的通信协议");
+           }
+           System.out.println("[server 解码器]读取到请求头，id："+header.getRequestID());
            if(buf.readableBytes()>=header.getDataLen()){
                //处理指针
                buf.readBytes(100);

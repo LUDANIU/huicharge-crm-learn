@@ -18,7 +18,7 @@ import java.net.InetSocketAddress;
 public class TestClass {
     @Test
     public void test() {
-        NioEventLoopGroup group = new NioEventLoopGroup(1);
+        NioEventLoopGroup group = new NioEventLoopGroup(20);
         NioEventLoopGroup work=group;
         ServerBootstrap serverBootstrap=new ServerBootstrap();
         ChannelFuture bind = serverBootstrap.group(group, work)
