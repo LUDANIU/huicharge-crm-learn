@@ -1,2 +1,2 @@
 # huicharge-crm-learn
-私人学习项目
+学习项目
